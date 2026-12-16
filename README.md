@@ -1,5 +1,5 @@
 # Global-E-Commerce-Sales-Financial-Dashboard-2021-2024-
-# Global E-Commerce Sales & Financial Dashboard (2021–2024)
+
 
 **Elevate Labs — Task 4: Interactive Dashboard Design & Executive Summary**
 
