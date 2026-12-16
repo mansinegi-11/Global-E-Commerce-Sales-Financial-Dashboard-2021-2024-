@@ -1,8 +1,5 @@
 # Global-E-Commerce-Sales-Financial-Dashboard-2021-2024-
 
-
-**Elevate Labs — Task 4: Interactive Dashboard Design & Executive Summary**
-
 An interactive two-page Power BI executive dashboard and accompanying PowerPoint summary analyzing 10,000 global e-commerce transactions from 2021 to 2024. Built to help business stakeholders track revenue, profitability, category concentration, customer segments, order fulfillment, and regional margins.
 
 ## Project Objectives
